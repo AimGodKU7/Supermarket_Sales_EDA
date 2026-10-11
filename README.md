@@ -17,7 +17,6 @@ This project explores supermarket sales data using Python to identify sales patt
 
 * Python
 * Pandas
-* NumPy
 * Matplotlib
 * Seaborn
 * Jupyter Notebook
